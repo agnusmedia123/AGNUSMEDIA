@@ -1,0 +1,25 @@
+{
+  "name": "Testimonial",
+  "type": "object",
+  "properties": {
+    "author_name": {
+      "type": "string"
+    },
+    "author_title": {
+      "type": "string"
+    },
+    "author_image": {
+      "type": "string"
+    },
+    "quote": {
+      "type": "string"
+    },
+    "logo_image": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "author_name",
+    "quote"
+  ]
+}
