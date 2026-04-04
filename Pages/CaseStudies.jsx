@@ -22,7 +22,7 @@ export default function CaseStudies() {
               Our Case Studies
             </span>
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-slate-900">
-              Real Stories. <span className="nalu-heading-gradient">Real Results.</span>
+              Trusted Partnerships. <span className="nalu-heading-gradient">Proven Impact.</span>
             </h2>
             <p className="text-lg text-slate-500 max-w-2xl mx-auto">
               Take a look at some of our client success stories.
@@ -41,10 +41,10 @@ export default function CaseStudies() {
               {/* Left: Text */}
               <div className="p-12 md:p-16 flex flex-col justify-center">
                 <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-5 leading-tight">
-                  Mike Thurston
+                  Mike Thurston — The Way Forward Podcast
                 </h2>
                 <p className="text-slate-500 text-base leading-relaxed mb-10">
-                  How Agnus Media Would Scale "The Way Forward" Podcast to 268% Higher Average View
+                  Produced as a pilot collaboration at the podcast's request to showcase Agnus Media's end-to-end podcast production and scaling system
                 </p>
                 <div>
                   <a

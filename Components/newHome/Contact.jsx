@@ -60,7 +60,7 @@ export default function Contact() {
               Launch or Grow Your <span className="nalu-heading-gradient">Podcast</span>
             </h2>
             <p className="mt-4 text-lg text-gray-300">
-              We'll dive into your Podcast goals and show you how we can help.
+              Book a call and we'll map out your podcast growth strategy together.
             </p>
           </div>
           

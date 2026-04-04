@@ -121,7 +121,7 @@ export default function Resources() {
         >
           <h1 className="text-4xl md:text-5xl font-bold text-slate-900 mb-3">Resources</h1>
           <p className="text-slate-500 text-lg">
-            Read some of our curated top resources to get your business performing.
+            Read some of our curated top resources to get your podcast performing.
           </p>
         </motion.div>
 

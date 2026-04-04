@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import { TrendingUp, Users, Download, Play } from 'lucide-react';
+import { TrendingUp, Users, Download } from 'lucide-react';
 
 export default function Stats() {
   const [hasAnimated, setHasAnimated] = useState(false);
@@ -32,13 +32,6 @@ export default function Stats() {
       icon: Download,
       suffix: '+'
     },
-    { 
-      number: 500, 
-      label: 'Episodes Produced', 
-      color: 'text-green-400',
-      icon: Play,
-      suffix: '+'
-    }
   ];
 
   useEffect(() => {
@@ -77,7 +70,7 @@ export default function Stats() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-16">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-16 max-w-4xl mx-auto">
           {stats.map((stat, index) => (
             <motion.div 
               key={index} 

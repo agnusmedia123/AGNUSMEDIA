@@ -51,12 +51,12 @@ export default function Hero() {
 
       <div className="relative z-10 text-center px-4 sm:px-6 lg:px-8">
         <h1 className="intervogue-clean text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-4 sm:mb-6 leading-tight">
-          <span className="no-watermark">End-to-End</span> Podcast Production for
+          We launch and grow podcasts for
           <br className="hidden sm:block" />
-          <span className="gradient-text-animate">B2B & Tech Companies</span>
+          <span className="gradient-text-animate">Venture Capital Firms, founders & B2B tech companies</span>
         </h1>
         <p className="text-base sm:text-lg md:text-xl lg:text-2xl max-w-3xl mx-auto text-gray-300 leading-relaxed px-2 sm:px-0">
-          We launch and grow podcasts for B2B and Tech companies so you can focus on your business while we handle the rest
+          Agnus Media is the strategic podcast partner for venture capital firms, AI & B2B Tech companies, founders that want to turn podcast into leverage — whether by starting a new podcast or optimizing an existing one
         </p>
         <div className="mt-8 sm:mt-10">
           <Button 
