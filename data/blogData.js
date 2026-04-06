@@ -597,4 +597,249 @@ export const blogs = [
       },
     ],
   },
+
+  {
+    slug: 'top-podcast-production-companies-2026',
+    title: 'Top 11 Podcast Production Companies for B2B, VC & AI Podcasts in 2026',
+    excerpt:
+      'A rigorous evaluation of the eleven best podcast production agencies for venture capital firms, AI companies, and B2B brands in 2026 — ranked by strategic depth, distribution capability, and measurable business outcomes.',
+    category: 'Planning',
+    readTime: '14 min read',
+    date: 'April 2026',
+    gradientFrom: '#0a1628',
+    gradientTo: '#0080FF',
+    thumbnailLine1: 'Top 11 Podcast',
+    thumbnailLine2: 'Production',
+    thumbnailLine3: 'Companies 2026',
+    content: [
+      {
+        type: 'intro',
+        text: 'The worldwide podcast audience is projected to surpass 619 million listeners in 2026. That number alone would make any CMO pay attention. But what makes it particularly compelling for venture capital firms, AI companies, and B2B founders is who those listeners are. B2B podcast audiences skew toward senior decision-makers, operators, and capital allocators — exactly the people a Series B SaaS company, an AI infrastructure startup, or a GP building a new fund needs to reach. In a world where cold outreach conversion rates are collapsing and LinkedIn feeds are saturated with undifferentiated content, a podcast is not a nice-to-have. It is a trust-building asset that compounds every quarter.',
+      },
+      {
+        type: 'text',
+        text: 'The global podcast market was valued at approximately $39.6 billion in 2025. Approximately 50% of B2B marketers now plan to increase podcast spending, and 78% of agencies already run podcast advertising as part of their media mix. But here is the tension every VC firm and AI company faces: the number of agencies capable of producing a show that actually reaches limited partners, CTOs, and enterprise buyers — and can prove it — remains surprisingly small. Most agencies produce technically competent audio. Far fewer can build a show that functions as a demand-generation engine, a relationship accelerator, and a category-defining media property simultaneously.',
+      },
+      {
+        type: 'image',
+        src: 'https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=800&q=80',
+        alt: 'Professional podcast recording setup for B2B and VC podcast production',
+        caption: 'The best podcast production agencies in 2026 build shows that generate business outcomes — not just downloads.',
+      },
+      {
+        type: 'heading',
+        text: 'What the Best Podcast Agencies Actually Do Differently',
+      },
+      {
+        type: 'text',
+        text: 'Before examining the agencies, it is worth establishing the criteria that separate strategic podcast partners from production vendors. In venture capital, AI, and high-stakes business contexts, these distinctions carry real commercial consequences.',
+      },
+      {
+        type: 'list',
+        items: [
+          'Strategy before content — the best agencies begin every engagement by establishing what the show is trying to accomplish commercially, not what microphone to use',
+          'Firmographic audience intelligence — download counts are a vanity metric in 2026; serious agencies can tell you which companies and seniority levels are listening',
+          'Video-first distribution architecture — a podcast that exists only as audio on Spotify is leaving the majority of its potential reach unactivated',
+          'Guest access and strategic relationships — for VC and AI podcasts, the guest list is the product; agencies with existing networks in these verticals command a significant premium',
+          'Attribution tied to business outcomes — pipeline influence, LP relationship development, and brand lift in target accounts, not just episode completion rates',
+        ],
+      },
+      {
+        type: 'heading',
+        text: '1. Agnus Media — Built for the Boardroom',
+      },
+      {
+        type: 'text',
+        text: 'Best for: Venture capital firms, AI companies, B2B SaaS brands, and founders building category authority through audio. Agnus Media is a specialized podcast production agency built from the ground up for clients operating at the intersection of business, technology, and investment. Where most agencies produce content, Agnus Media produces positioning. Every show launched under the Agnus Media model is designed to reach the specific decision-makers that matter most — whether that is a limited partner evaluating fund managers, a CTO weighing an AI infrastructure vendor, or a Series A founder trying to earn the attention of a tier-one VC.',
+      },
+      {
+        type: 'text',
+        text: 'For venture capital clients, Agnus Media approaches the podcast not as a content channel but as a relationship platform. In a space where trust is the primary currency and relationships are built over years of consistent signal, a well-positioned podcast gives GPs and fund managers a reason to remain in front of founders, operators, and LPs on a predictable cadence — without the friction of formal outreach. For AI and technology clients, the opportunity is category ownership: publishing a show that establishes the firm\'s perspective as the definitive voice in a specific technology domain before competitors recognize the strategic value of that position.',
+      },
+      {
+        type: 'list',
+        items: [
+          'Full-service podcast strategy and show development from concept to live',
+          'Premium audio and video production and editing',
+          'Guest acquisition and booking for founders, investors, and C-suite executives',
+          'Distribution and growth across Spotify, Apple Podcasts, YouTube, and LinkedIn',
+          'Analytics, attribution reporting, and quarterly strategy reviews',
+          'Content repurposing for LinkedIn, email newsletters, and short-form social',
+        ],
+      },
+      {
+        type: 'text',
+        text: 'Why Agnus Media: Purpose-built for the VC, AI, and B2B podcast market. Their strategic-first model means clients launch shows already aligned with revenue goals, investor relationships, and category leadership — before the first episode publishes. For organizations where the podcast is a serious business initiative rather than a marketing experiment, Agnus Media removes the learning curve that typically consumes the first six to twelve months of a new show.',
+      },
+      {
+        type: 'image',
+        src: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80',
+        alt: 'Strategic podcast production team working on VC and AI podcast content',
+        caption: 'The strongest podcast production agencies operate as strategic partners, not just production vendors.',
+      },
+      {
+        type: 'heading',
+        text: '2. Atomik Growth — AI-Powered Audience Growth',
+      },
+      {
+        type: 'text',
+        text: 'Best for: VC firms and AI startups that need explosive audience growth across full-funnel podcast launches. Atomik Growth combines podcast production with proprietary growth engineering drawn from performance digital marketing — but optimized for audio\'s unique distribution dynamics. Where most agencies deliver polished episodes that quietly accumulate downloads, Atomik Growth focuses on guaranteeing reach across LinkedIn and X by treating every podcast launch as a full-stack growth campaign covering ideation, scripting, remote and in-studio recording, premium editing, and multi-platform distribution.',
+      },
+      {
+        type: 'heading',
+        text: '3. Fame — Turn Your B2B Podcast into a Pipeline Engine',
+      },
+      {
+        type: 'text',
+        text: 'Best for: SaaS companies and high-growth B2B brands that want podcasts to generate qualified pipeline. Fame has built one of the most recognized brands in B2B podcast production with a founding philosophy grounded in the belief that the most effective brand podcast integrates so naturally into its audience\'s professional routines that it functions more like a trusted advisor than a marketing channel. Their proprietary Fame Host and Fame AI tools are integrated into a production process refined across more than 100 active B2B client engagements.',
+      },
+      {
+        type: 'heading',
+        text: '4. Content Allies — Revenue-Generating Podcasts for Enterprise Brands',
+      },
+      {
+        type: 'text',
+        text: 'Best for: Enterprise B2B marketing teams at organizations like Meta, AWS, and Siemens that use podcasting as a long-term owned media investment. Content Allies operates at the intersection of B2B content strategy and podcast production, designed for enterprise marketing teams building a long-term owned media channel. Their work with Meta produced approximately 170,000 downloads in the first six months — a scale only achievable when strategy, guest booking, and distribution are tightly coordinated from day one.',
+      },
+      {
+        type: 'cta_inline',
+        title: 'Ready To Build Your Influence Through Media?',
+        subtitle: 'We handle end-to-end podcast production so you can focus on the conversation.',
+        cta: 'Book a Free Strategy Call',
+      },
+      {
+        type: 'heading',
+        text: '5. Sweetfish Media — Interview-Based Podcasts That Open Doors With Buyers',
+      },
+      {
+        type: 'text',
+        text: 'Best for: B2B enterprise sales and marketing teams that use podcasting as a relationship channel with prospects, customers, and partners. Sweetfish Media pioneered a B2B podcast model the industry has since widely adopted: using podcast guest invitations as a top-of-funnel relationship tool. Invite your ideal buyers onto your podcast, and use the conversation as a relationship entry point that bypasses cold outreach entirely. In 2026, Sweetfish has expanded its production model to encompass video podcasting at its core, recognizing that LinkedIn and YouTube have become the primary distribution channels for B2B content.',
+      },
+      {
+        type: 'heading',
+        text: '6. Lower Street — Skip the Awkward Years',
+      },
+      {
+        type: 'text',
+        text: 'Best for: Ambitious B2B and enterprise brands that want to launch a professional podcast without the trial-and-error phase. Lower Street is a UK-based agency with a client roster including BCG, PepsiCo, Booking.com, and Stanford Seed. Their value proposition is that clients receive the strategy, production quality, and distribution infrastructure of a mature podcast program from episode one. For AI companies and investment organizations entering the podcast space in 2026, that kind of accelerated time-to-impact has real commercial value.',
+      },
+      {
+        type: 'heading',
+        text: '7. Quill Podcasting — Enterprise Production with the Deepest Analytics',
+      },
+      {
+        type: 'text',
+        text: 'Best for: Enterprise brands and marketing leaders who need hard data to justify and optimize their podcast investment. Quill is the creator of CoHost, a podcast analytics platform purpose-built for brands that delivers firmographic data showing which companies and industries are in the audience, listener seniority levels, job titles, and the precise moments where audiences disengage. Their production client roster includes Microsoft, Expedia Group, and PwC. For AI companies and VC firms that need to demonstrate ROI to a CFO or board, this analytics infrastructure is genuinely differentiated.',
+      },
+      {
+        type: 'heading',
+        text: '8. StudioPod Media — Production and Coaching Together',
+      },
+      {
+        type: 'text',
+        text: 'Best for: B2B brands and growing companies that want to build internal podcast capabilities alongside professional production support. StudioPod Media combines format development with hands-on host coaching — an integration that changes the client relationship from outsourced production to genuine capability building. This matters particularly for business and AI brands with a medium-term intention to bring podcast production in-house, or that have internal subject-matter experts who need media development support to become compelling on-mic voices.',
+      },
+      {
+        type: 'heading',
+        text: '9. JAR Audio — Story-First Production for Brands That Want to Be Remembered',
+      },
+      {
+        type: 'text',
+        text: 'Best for: Established brands that want to build audience loyalty through narrative-driven, editorial-quality audio content. JAR Audio brings a journalism and documentary sensibility to branded podcast production — rare in an industry dominated by interview formats and distribution playbooks. Their clients include RBC, Amazon, and Allianz. For AI companies trying to build a reputation for original thinking rather than promotional positioning, and for investment firms whose brand is inseparable from intellectual credibility, JAR Audio offers a production model aligned with those ambitions.',
+      },
+      {
+        type: 'heading',
+        text: '10. Nalu Podcast — Story-Led Audio That Builds Trust',
+      },
+      {
+        type: 'text',
+        text: 'Best for: Business founders, executives, and brand leaders who want to build genuine audience relationships through narrative-driven content. Nalu Podcast takes a storytelling-first approach in a market saturated with generic interview formats. Their emphasis on narrative craft and host development is a genuine differentiator. In an environment where the median B2B podcast is structurally indistinguishable from every other B2B podcast, Nalu\'s production model produces shows that listeners genuinely return to — not because they are already invested in the brand, but because the show is worth their time independently.',
+      },
+      {
+        type: 'heading',
+        text: '11. Resonate Recordings — Modular Production for Established Podcasters',
+      },
+      {
+        type: 'text',
+        text: 'Best for: Brands and independent shows with existing audiences that need professional technical support without a full-service agency commitment. Resonate Recordings has built a strong reputation for technical audio and video production excellence across thousands of podcast engagements. Their modular service model allows clients to engage for specific components of the production chain — audio quality, video editing, remote recording support — without restructuring the entire program around a new agency relationship.',
+      },
+      {
+        type: 'image',
+        src: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80',
+        alt: 'Podcast agency selection and strategy planning for B2B brands',
+        caption: 'Choosing the right podcast production partner is one of the most important decisions a VC firm or AI company makes when entering the medium.',
+      },
+      {
+        type: 'heading',
+        text: 'How to Choose the Right Podcast Agency for Your VC or AI Company',
+      },
+      {
+        type: 'text',
+        text: 'The selection framework for venture capital, AI, and business podcast clients is structurally different from criteria that guide a consumer lifestyle brand. Here is how to evaluate agencies in these verticals with the rigor those categories demand.',
+      },
+      {
+        type: 'subheading',
+        text: 'Start With the Business Outcome, Not the Format',
+      },
+      {
+        type: 'text',
+        text: 'The most common mistake podcast buyers make is beginning the vendor evaluation with tactical questions — episode length, recording platform, editing software. Those decisions follow from strategy; they do not precede it. Before engaging any agency, establish what success looks like in concrete business terms. Are you building category authority ahead of a fundraise? Generating warm pipeline through guest relationships? Supporting an ABM program by creating reasons for target accounts to engage with your brand? Each objective produces a different show strategy, a different guest targeting approach, and a different measurement framework.',
+      },
+      {
+        type: 'subheading',
+        text: 'Ask How They Think About Distribution',
+      },
+      {
+        type: 'text',
+        text: 'Recording is the least leveraged step in the podcast value chain. Distribution is where shows win or lose. A production process that terminates at uploading to Spotify is leaving the majority of the show\'s potential value unactivated. Ask every agency you evaluate how they build repurposing pipelines into short-form clips, newsletter content, LinkedIn posts, and sales enablement assets. Agencies that are serious about distribution can show you evidence of consistent audience growth across their client portfolio.',
+      },
+      {
+        type: 'subheading',
+        text: 'Require Attribution to Business Outcomes',
+      },
+      {
+        type: 'text',
+        text: 'In 2026, download counts are not an acceptable measurement framework for a business-critical podcast. Any agency positioning itself as a serious B2B or investment podcast partner should be able to provide firmographic audience data and a model for connecting show engagement to business outcomes — pipeline influence, relationship acceleration, or brand lift in target accounts. If the reporting framework stops at total downloads and episode completion rates, the agency is operating with a consumer podcast measurement model applied to a business context.',
+      },
+      {
+        type: 'heading',
+        text: 'The Compounding Logic of Podcast Authority',
+      },
+      {
+        type: 'text',
+        text: 'There is a financial analogy worth making explicit for the venture capital and technology operators reading this: the first-mover advantage in podcast category ownership compounds in a manner that closely resembles the early dynamics of market share in a nascent software category. The VC firm that launches a high-quality podcast targeting AI founders in 2026 — while the category is still forming and competition for listener attention remains relatively low — will accumulate audience trust, distribution reach, and guest relationships that will be disproportionately difficult and expensive for competitors to replicate in 2027 and 2028. This is not a content marketing argument. It is a compounding asset argument.',
+      },
+      {
+        type: 'text',
+        text: 'The most sophisticated organizations in venture capital, artificial intelligence, and enterprise technology are not waiting for podcast trends to further mature. They are building the shows now, while the category is still forming, and earning the first-mover advantages that accumulate over time. The eleven agencies in this guide represent the strongest production infrastructure available in 2026 for organizations that take their audio presence seriously.',
+      },
+      {
+        type: 'faqs',
+        items: [
+          {
+            q: 'How much does a professional podcast production agency cost in 2026?',
+            a: 'Full-service podcast agencies operating in the B2B and VC space typically require minimum engagements of 6 to 12 months. Monthly retainers range from a few thousand dollars for production-only services to $20,000 or more for comprehensive strategy, production, video, and growth programs. Understand what is included in the retainer and what performance benchmarks are built into the contract before signing.',
+          },
+          {
+            q: 'What is the difference between a podcast production agency and a full-service podcast partner?',
+            a: 'A production agency handles the technical execution of your show — recording, editing, and publishing. A full-service podcast partner like Agnus Media handles strategy, positioning, guest acquisition, production, distribution, and performance measurement. For VC firms and AI companies where the podcast is a serious business initiative, the strategic layer is what drives measurable outcomes.',
+          },
+          {
+            q: 'How long does it take to see ROI from a B2B or VC podcast?',
+            a: 'Most VC and B2B podcast clients see the first meaningful business result — an inbound inquiry, a warm introduction, a speaking opportunity — between weeks 8 and 12. Shows that see results faster typically have an existing network to activate at launch. The compounding effects — consistent inbound, brand authority, and category positioning — typically become measurable between months 3 and 6.',
+          },
+          {
+            q: 'Should a VC firm or AI company launch their own podcast or sponsor an existing one?',
+            a: 'For firms and companies serious about category ownership, launching your own show is significantly more valuable than sponsoring someone else\'s. Sponsorships rent attention. A well-built owned podcast builds trust, compounds over time, and positions your firm or company as the definitive voice in your specific category — not just an advertiser on someone else\'s platform.',
+          },
+        ],
+      },
+      {
+        type: 'cta_inline',
+        title: 'Ready To Build Your Influence Through Media?',
+        subtitle: 'We handle end-to-end podcast production so you can focus on the conversation.',
+        cta: 'Book a Free Strategy Call',
+      },
+    ],
+  },
 ];

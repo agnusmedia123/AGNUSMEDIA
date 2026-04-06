@@ -48,7 +48,7 @@ const Process = memo(() => {
           Our 3-Step <span className="nalu-heading-gradient">Launch</span> & <span className="nalu-heading-gradient">Growth</span> Process
         </h2>
         <p className="mt-4 text-lg max-w-2xl mx-auto text-slate-600 leading-relaxed">
-            We work with tech companies to produce strategic, conversion-focused shows that build trust and generate leads.
+            Agnus Media is the strategic podcast partner for venture capital firms, AI & B2B Tech companies, founders that want to turn podcast into leverage — whether by starting a new podcast or optimizing an existing one.
           </p>
         </div>
 

@@ -6,7 +6,7 @@ import logo from '../logo.png';
 export default function Footer() {
   const socialLinks = [
     { icon: Linkedin, href: 'https://www.linkedin.com/company/agnusmedia/?viewAsMember=true', label: 'LinkedIn' },
-    { icon: Instagram, href: 'https://www.instagram.com/agnusmedia/', label: 'Instagram' }
+    { icon: Instagram, href: 'https://www.instagram.com/p/DWtmPOiiIRM/?igsh=MWVxeXAyOThlbnB3aw==', label: 'Instagram' }
   ];
 
   return (
@@ -27,7 +27,7 @@ export default function Footer() {
               </a>
             </div>
             <p className="text-gray-300 text-sm">
-              Podcast Production for B2B & Tech Companies
+              The Strategic Podcast Partner for Venture Capital Firms, AI & B2B Tech Companies and Founders.
             </p>
           </div>
 

@@ -41,7 +41,7 @@ export default function CaseStudies() {
               {/* Left: Text */}
               <div className="p-12 md:p-16 flex flex-col justify-center">
                 <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-5 leading-tight">
-                  Mike Thurston — The Way Forward Podcast
+                  The Way Forward Podcast
                 </h2>
                 <p className="text-slate-500 text-base leading-relaxed mb-10">
                   Produced as a pilot collaboration at the podcast's request to showcase Agnus Media's end-to-end podcast production and scaling system
